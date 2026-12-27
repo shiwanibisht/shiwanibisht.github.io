@@ -4,6 +4,9 @@ title: Projects
 permalink: /projects/
 ---
 
+<h2> Pare Down </h2>
+A browser extension for Chrome and Firefox that hides duplicate products on shopping sites, so you see each one once. Read <a href="/projects/pare-down/">why I made it</a>, or <a href="/pare-down-site/">go straight to the Pare Down site</a>.
+
 <h2> 2048 AI Solver </h2>
 See it in action <a href="/2048AI">here</a>.
 
